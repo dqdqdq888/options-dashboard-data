@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-24T08:52:28.089547+00:00",
+    "generated_at_utc": "2026-12-24T09:02:28.959040+00:00",
     "bundle_version": 1,
     "asset_count": 1,
     "successful_source_count": 1,
@@ -27,8 +27,8 @@
       "asset_code": "TENCENT",
       "status": "ok",
       "message": "",
-      "retrieved_at": "2026-12-24T08:52:27.006114+00:00",
-      "contract_count": 1126,
+      "retrieved_at": "2026-12-24T09:02:28.009062+00:00",
+      "contract_count": 998,
       "provider": "HKEX"
     },
     {
@@ -59,7 +59,7 @@
         "source_type": "website_scrape",
         "delayed": true,
         "status": "ok",
-        "retrieved_at": "2026-12-24T08:52:27.006114+00:00",
+        "retrieved_at": "2026-12-24T09:02:28.009062+00:00",
         "notes": [
           "腾讯港股期权链来自 HKEX 公共网页，腾讯现价来自 Yahoo Finance 公共行情。"
         ]
@@ -77,7 +77,7 @@
           "percent_change": null,
           "volume": null,
           "open_interest": null,
-          "trade_time": "2026-12-24T08:52:27.006114+00:00",
+          "trade_time": "2026-12-24T09:02:28.009062+00:00",
           "trade_time_epoch": null
         }
       ],
@@ -148,15 +148,6 @@
         {
           "underlying_symbol": "HK.00700",
           "chain_symbol": "HK.00700",
-          "label": "2027-09-29",
-          "chain_type": "stock_options",
-          "expiry_date": "2027-09-29",
-          "days_to_expiry": 279,
-          "page_url": null
-        },
-        {
-          "underlying_symbol": "HK.00700",
-          "chain_symbol": "HK.00700",
           "label": "2027-12-30",
           "chain_type": "stock_options",
           "expiry_date": "2027-12-30",
@@ -172,14 +163,13 @@
         "2027-02-25",
         "2027-03-30",
         "2027-06-29",
-        "2027-09-29",
         "2027-12-30"
       ],
       "summary": {
-        "contract_count": 119,
-        "put_count": 119,
+        "contract_count": 108,
+        "put_count": 108,
         "call_count": 0,
-        "expiry_count": 9,
+        "expiry_count": 8,
         "underlying_count": 1,
         "top_expiries_by_open_interest": [
           {
@@ -208,13 +198,6 @@
             "total_open_interest": 79202,
             "total_volume": 206,
             "avg_iv": 0.3264,
-            "contract_count": 11
-          },
-          {
-            "expiry_date": "2027-09-29",
-            "total_open_interest": 36358,
-            "total_volume": 896,
-            "avg_iv": 0.32539999999999997,
             "contract_count": 11
           },
           {
@@ -497,17 +480,17 @@
             "cash_secured_put_annualized_pct": 44.36
           },
           {
-            "contract_symbol": "HK.TCH270929P370000",
+            "contract_symbol": "HK.TCH270330P350000",
             "underlying_symbol": "HK.00700",
-            "expiry_date": "2027-09-29",
-            "strike_price": 370.0,
-            "last_price": 0.0,
+            "expiry_date": "2027-03-30",
+            "strike_price": 350.0,
+            "last_price": 17.43,
             "bid_price": 0.0,
             "ask_price": 0.0,
-            "volume": 750,
-            "open_interest": 1873,
-            "implied_volatility": null,
-            "cash_secured_put_annualized_pct": -3.89
+            "volume": 676,
+            "open_interest": 28169,
+            "implied_volatility": 0.31629999999999997,
+            "cash_secured_put_annualized_pct": 18.93
           }
         ],
         "top_puts_by_annualized": [
@@ -665,7 +648,7 @@
           "moneyness_pct": 0.0027855153203342198,
           "moneyness_bucket": "-5%~+5%",
           "cash_secured_put_annualized_pct": 22.87,
-          "trade_time": "2026-12-24T08:47:05.228596+00:00",
+          "trade_time": "2026-12-24T08:58:19.727922+00:00",
           "contract_multiplier": 100
         },
         {
@@ -689,7 +672,7 @@
           "moneyness_pct": 0.14206128133704743,
           "moneyness_bucket": "+10%~+20%",
           "cash_secured_put_annualized_pct": -47.29,
-          "trade_time": "2026-12-24T08:47:05.228596+00:00",
+          "trade_time": "2026-12-24T08:58:19.727922+00:00",
           "contract_multiplier": 100
         },
         {
@@ -713,7 +696,7 @@
           "moneyness_pct": -0.02506963788300831,
           "moneyness_bucket": "-5%~+5%",
           "cash_secured_put_annualized_pct": 18.93,
-          "trade_time": "2026-12-24T08:47:05.228596+00:00",
+          "trade_time": "2026-12-24T08:58:19.727922+00:00",
           "contract_multiplier": 100
         },
         {
@@ -737,7 +720,7 @@
           "moneyness_pct": -0.02506963788300831,
           "moneyness_bucket": "-5%~+5%",
           "cash_secured_put_annualized_pct": 22.6,
-          "trade_time": "2026-12-24T08:42:16.529778+00:00",
+          "trade_time": "2026-12-24T08:53:52.054317+00:00",
           "contract_multiplier": 100
         },
         {
@@ -761,7 +744,7 @@
           "moneyness_pct": 0.11420612813370479,
           "moneyness_bucket": "+10%~+20%",
           "cash_secured_put_annualized_pct": -38.97,
-          "trade_time": "2026-12-24T08:47:05.228596+00:00",
+          "trade_time": "2026-12-24T08:58:19.727922+00:00",
           "contract_multiplier": 100
         },
         {
@@ -785,7 +768,7 @@
           "moneyness_pct": -0.05292479108635095,
           "moneyness_bucket": "-10%~-5%",
           "cash_secured_put_annualized_pct": 6.26,
-          "trade_time": "2026-12-24T08:42:16.529778+00:00",
+          "trade_time": "2026-12-24T08:53:52.054317+00:00",
           "contract_multiplier": 100
         },
         {
@@ -809,7 +792,7 @@
           "moneyness_pct": -0.02506963788300831,
           "moneyness_bucket": "-5%~+5%",
           "cash_secured_put_annualized_pct": 25.33,
-          "trade_time": "2026-12-24T08:44:29.761291+00:00",
+          "trade_time": "2026-12-24T08:55:48.249372+00:00",
           "contract_multiplier": 100
         },
         {
@@ -833,7 +816,7 @@
           "moneyness_pct": -0.10863509749303624,
           "moneyness_bucket": "-20%~-10%",
           "cash_secured_put_annualized_pct": 6.49,
-          "trade_time": "2026-12-24T08:44:29.761291+00:00",
+          "trade_time": "2026-12-24T08:55:48.249372+00:00",
           "contract_multiplier": 100
         },
         {
@@ -857,7 +840,7 @@
           "moneyness_pct": -0.13649025069637888,
           "moneyness_bucket": "-20%~-10%",
           "cash_secured_put_annualized_pct": 1.18,
-          "trade_time": "2026-12-24T08:42:16.529778+00:00",
+          "trade_time": "2026-12-24T08:53:52.054317+00:00",
           "contract_multiplier": 100
         },
         {
@@ -881,7 +864,7 @@
           "moneyness_pct": -0.02506963788300831,
           "moneyness_bucket": "-5%~+5%",
           "cash_secured_put_annualized_pct": 15.72,
-          "trade_time": "2026-12-24T08:48:34.973534+00:00",
+          "trade_time": "2026-12-24T08:59:38.113818+00:00",
           "contract_multiplier": 100
         },
         {
@@ -905,7 +888,7 @@
           "moneyness_pct": 0.03064066852367686,
           "moneyness_bucket": "-5%~+5%",
           "cash_secured_put_annualized_pct": 27.95,
-          "trade_time": "2026-12-24T08:42:16.529778+00:00",
+          "trade_time": "2026-12-24T08:53:52.054317+00:00",
           "contract_multiplier": 100
         },
         {
@@ -929,7 +912,7 @@
           "moneyness_pct": 0.058495821727019504,
           "moneyness_bucket": "+5%~+10%",
           "cash_secured_put_annualized_pct": 9.45,
-          "trade_time": "2026-12-24T08:42:16.529778+00:00",
+          "trade_time": "2026-12-24T08:53:52.054317+00:00",
           "contract_multiplier": 100
         },
         {
@@ -953,7 +936,7 @@
           "moneyness_pct": 0.11420612813370479,
           "moneyness_bucket": "+10%~+20%",
           "cash_secured_put_annualized_pct": -623.54,
-          "trade_time": "2026-12-24T08:42:16.529778+00:00",
+          "trade_time": "2026-12-24T08:53:52.054317+00:00",
           "contract_multiplier": 100
         },
         {
@@ -977,7 +960,7 @@
           "moneyness_pct": -0.05292479108635095,
           "moneyness_bucket": "-10%~-5%",
           "cash_secured_put_annualized_pct": 0.0,
-          "trade_time": "2026-12-24T08:48:34.973534+00:00",
+          "trade_time": "2026-12-24T08:59:38.113818+00:00",
           "contract_multiplier": 100
         },
         {
@@ -1001,7 +984,7 @@
           "moneyness_pct": -0.13649025069637888,
           "moneyness_bucket": "-20%~-10%",
           "cash_secured_put_annualized_pct": 6.89,
-          "trade_time": "2026-12-24T08:47:05.228596+00:00",
+          "trade_time": "2026-12-24T08:58:19.727922+00:00",
           "contract_multiplier": 100
         },
         {
@@ -1025,7 +1008,7 @@
           "moneyness_pct": 0.058495821727019504,
           "moneyness_bucket": "+5%~+10%",
           "cash_secured_put_annualized_pct": 13.74,
-          "trade_time": "2026-12-24T08:47:05.228596+00:00",
+          "trade_time": "2026-12-24T08:58:19.727922+00:00",
           "contract_multiplier": 100
         },
         {
@@ -1049,7 +1032,7 @@
           "moneyness_pct": 0.058495821727019504,
           "moneyness_bucket": "+5%~+10%",
           "cash_secured_put_annualized_pct": 12.34,
-          "trade_time": "2026-12-24T08:48:34.973534+00:00",
+          "trade_time": "2026-12-24T08:59:38.113818+00:00",
           "contract_multiplier": 100
         },
         {
@@ -1073,7 +1056,7 @@
           "moneyness_pct": -0.13649025069637888,
           "moneyness_bucket": "-20%~-10%",
           "cash_secured_put_annualized_pct": 7.93,
-          "trade_time": "2026-12-24T08:48:34.973534+00:00",
+          "trade_time": "2026-12-24T08:59:38.113818+00:00",
           "contract_multiplier": 100
         },
         {
@@ -1097,7 +1080,7 @@
           "moneyness_pct": 0.0027855153203342198,
           "moneyness_bucket": "-5%~+5%",
           "cash_secured_put_annualized_pct": -0.54,
-          "trade_time": "2026-12-24T08:48:34.973534+00:00",
+          "trade_time": "2026-12-24T08:59:38.113818+00:00",
           "contract_multiplier": 100
         },
         {
@@ -1121,7 +1104,7 @@
           "moneyness_pct": -0.05292479108635095,
           "moneyness_bucket": "-10%~-5%",
           "cash_secured_put_annualized_pct": 14.87,
-          "trade_time": "2026-12-24T08:47:05.228596+00:00",
+          "trade_time": "2026-12-24T08:58:19.727922+00:00",
           "contract_multiplier": 100
         },
         {
@@ -1145,7 +1128,7 @@
           "moneyness_pct": 0.03064066852367686,
           "moneyness_bucket": "-5%~+5%",
           "cash_secured_put_annualized_pct": 18.21,
-          "trade_time": "2026-12-24T08:47:05.228596+00:00",
+          "trade_time": "2026-12-24T08:58:19.727922+00:00",
           "contract_multiplier": 100
         },
         {
@@ -1169,7 +1152,7 @@
           "moneyness_pct": 0.08635097493036215,
           "moneyness_bucket": "+5%~+10%",
           "cash_secured_put_annualized_pct": 10.7,
-          "trade_time": "2026-12-24T08:44:29.761291+00:00",
+          "trade_time": "2026-12-24T08:55:48.249372+00:00",
           "contract_multiplier": 100
         },
         {
@@ -1193,7 +1176,7 @@
           "moneyness_pct": 0.14206128133704743,
           "moneyness_bucket": "+10%~+20%",
           "cash_secured_put_annualized_pct": 26.71,
-          "trade_time": "2026-12-24T08:42:16.529778+00:00",
+          "trade_time": "2026-12-24T08:53:52.054317+00:00",
           "contract_multiplier": 100
         },
         {
@@ -1217,7 +1200,7 @@
           "moneyness_pct": 0.03064066852367686,
           "moneyness_bucket": "-5%~+5%",
           "cash_secured_put_annualized_pct": 14.51,
-          "trade_time": "2026-12-24T08:48:34.973534+00:00",
+          "trade_time": "2026-12-24T08:59:38.113818+00:00",
           "contract_multiplier": 100
         },
         {
@@ -1241,7 +1224,7 @@
           "moneyness_pct": 0.0027855153203342198,
           "moneyness_bucket": "-5%~+5%",
           "cash_secured_put_annualized_pct": 36.36,
-          "trade_time": "2026-12-24T08:44:29.761291+00:00",
+          "trade_time": "2026-12-24T08:55:48.249372+00:00",
           "contract_multiplier": 100
         },
         {
@@ -1265,7 +1248,7 @@
           "moneyness_pct": -0.0807799442896936,
           "moneyness_bucket": "-10%~-5%",
           "cash_secured_put_annualized_pct": 2.58,
-          "trade_time": "2026-12-24T08:42:16.529778+00:00",
+          "trade_time": "2026-12-24T08:53:52.054317+00:00",
           "contract_multiplier": 100
         },
         {
@@ -1289,7 +1272,7 @@
           "moneyness_pct": 0.08635097493036215,
           "moneyness_bucket": "+5%~+10%",
           "cash_secured_put_annualized_pct": -30.22,
-          "trade_time": "2026-12-24T08:47:05.228596+00:00",
+          "trade_time": "2026-12-24T08:58:19.727922+00:00",
           "contract_multiplier": 100
         },
         {
@@ -1313,7 +1296,7 @@
           "moneyness_pct": -0.13649025069637888,
           "moneyness_bucket": "-20%~-10%",
           "cash_secured_put_annualized_pct": 4.07,
-          "trade_time": "2026-12-24T08:44:29.761291+00:00",
+          "trade_time": "2026-12-24T08:55:48.249372+00:00",
           "contract_multiplier": 100
         },
         {
@@ -1337,7 +1320,7 @@
           "moneyness_pct": 0.058495821727019504,
           "moneyness_bucket": "+5%~+10%",
           "cash_secured_put_annualized_pct": 14.41,
-          "trade_time": "2026-12-24T08:44:29.761291+00:00",
+          "trade_time": "2026-12-24T08:55:48.249372+00:00",
           "contract_multiplier": 100
         },
         {
@@ -1361,7 +1344,7 @@
           "moneyness_pct": -0.0807799442896936,
           "moneyness_bucket": "-10%~-5%",
           "cash_secured_put_annualized_pct": 10.11,
-          "trade_time": "2026-12-24T08:44:29.761291+00:00",
+          "trade_time": "2026-12-24T08:55:48.249372+00:00",
           "contract_multiplier": 100
         },
         {
@@ -1385,7 +1368,7 @@
           "moneyness_pct": -0.05292479108635095,
           "moneyness_bucket": "-10%~-5%",
           "cash_secured_put_annualized_pct": 16.19,
-          "trade_time": "2026-12-24T08:45:45.593161+00:00",
+          "trade_time": "2026-12-24T08:57:00.520975+00:00",
           "contract_multiplier": 100
         },
         {
@@ -1409,7 +1392,7 @@
           "moneyness_pct": 0.0027855153203342198,
           "moneyness_bucket": "-5%~+5%",
           "cash_secured_put_annualized_pct": 66.75,
-          "trade_time": "2026-12-24T08:42:16.529778+00:00",
+          "trade_time": "2026-12-24T08:53:52.054317+00:00",
           "contract_multiplier": 100
         },
         {
@@ -1433,31 +1416,7 @@
           "moneyness_pct": 0.11420612813370479,
           "moneyness_bucket": "+10%~+20%",
           "cash_secured_put_annualized_pct": 6.52,
-          "trade_time": "2026-12-24T08:44:29.761291+00:00",
-          "contract_multiplier": 100
-        },
-        {
-          "underlying_symbol": "HK.00700",
-          "contract_symbol": "HK.TCH270929P380000",
-          "display_symbol": "腾讯 270929 380.00 沽",
-          "chain_symbol": "HK.00700",
-          "option_type": "PUT",
-          "expiry_date": "2027-09-29",
-          "days_to_expiry": 279,
-          "strike_price": 380.0,
-          "last_price": 0.0,
-          "bid_price": 0.0,
-          "ask_price": 0.0,
-          "mid_price": null,
-          "volume": 0,
-          "open_interest": 5552,
-          "implied_volatility": null,
-          "delta": null,
-          "premium": 0.0,
-          "moneyness_pct": 0.058495821727019504,
-          "moneyness_bucket": "+5%~+10%",
-          "cash_secured_put_annualized_pct": -7.23,
-          "trade_time": "2026-12-24T08:50:04.339941+00:00",
+          "trade_time": "2026-12-24T08:55:48.249372+00:00",
           "contract_multiplier": 100
         },
         {
@@ -1481,7 +1440,7 @@
           "moneyness_pct": -0.10863509749303624,
           "moneyness_bucket": "-20%~-10%",
           "cash_secured_put_annualized_pct": 0.0,
-          "trade_time": "2026-12-24T08:48:34.973534+00:00",
+          "trade_time": "2026-12-24T08:59:38.113818+00:00",
           "contract_multiplier": 100
         },
         {
@@ -1505,7 +1464,7 @@
           "moneyness_pct": -0.0807799442896936,
           "moneyness_bucket": "-10%~-5%",
           "cash_secured_put_annualized_pct": 0.0,
-          "trade_time": "2026-12-24T08:47:05.228596+00:00",
+          "trade_time": "2026-12-24T08:58:19.727922+00:00",
           "contract_multiplier": 100
         },
         {
@@ -1529,7 +1488,7 @@
           "moneyness_pct": -0.05292479108635095,
           "moneyness_bucket": "-10%~-5%",
           "cash_secured_put_annualized_pct": 16.23,
-          "trade_time": "2026-12-24T08:44:29.761291+00:00",
+          "trade_time": "2026-12-24T08:55:48.249372+00:00",
           "contract_multiplier": 100
         },
         {
@@ -1553,31 +1512,7 @@
           "moneyness_pct": 0.11420612813370479,
           "moneyness_bucket": "+10%~+20%",
           "cash_secured_put_annualized_pct": -20.01,
-          "trade_time": "2026-12-24T08:48:34.973534+00:00",
-          "contract_multiplier": 100
-        },
-        {
-          "underlying_symbol": "HK.00700",
-          "contract_symbol": "HK.TCH270929P410000",
-          "display_symbol": "腾讯 270929 410.00 沽",
-          "chain_symbol": "HK.00700",
-          "option_type": "PUT",
-          "expiry_date": "2027-09-29",
-          "days_to_expiry": 279,
-          "strike_price": 410.0,
-          "last_price": 0.0,
-          "bid_price": 0.0,
-          "ask_price": 0.0,
-          "mid_price": null,
-          "volume": 0,
-          "open_interest": 4912,
-          "implied_volatility": null,
-          "delta": null,
-          "premium": 0.0,
-          "moneyness_pct": 0.14206128133704743,
-          "moneyness_bucket": "+10%~+20%",
-          "cash_secured_put_annualized_pct": -16.27,
-          "trade_time": "2026-12-24T08:50:04.339941+00:00",
+          "trade_time": "2026-12-24T08:59:38.113818+00:00",
           "contract_multiplier": 100
         },
         {
@@ -1601,31 +1536,7 @@
           "moneyness_pct": 0.14206128133704743,
           "moneyness_bucket": "+10%~+20%",
           "cash_secured_put_annualized_pct": -24.28,
-          "trade_time": "2026-12-24T08:48:34.973534+00:00",
-          "contract_multiplier": 100
-        },
-        {
-          "underlying_symbol": "HK.00700",
-          "contract_symbol": "HK.TCH270929P400000",
-          "display_symbol": "腾讯 270929 400.00 沽",
-          "chain_symbol": "HK.00700",
-          "option_type": "PUT",
-          "expiry_date": "2027-09-29",
-          "days_to_expiry": 279,
-          "strike_price": 400.0,
-          "last_price": 63.77,
-          "bid_price": 0.0,
-          "ask_price": 0.0,
-          "mid_price": null,
-          "volume": 3,
-          "open_interest": 4666,
-          "implied_volatility": 0.3272,
-          "delta": null,
-          "premium": 63.77,
-          "moneyness_pct": 0.11420612813370479,
-          "moneyness_bucket": "+10%~+20%",
-          "cash_secured_put_annualized_pct": 7.45,
-          "trade_time": "2026-12-24T08:50:04.339941+00:00",
+          "trade_time": "2026-12-24T08:59:38.113818+00:00",
           "contract_multiplier": 100
         },
         {
@@ -1649,7 +1560,7 @@
           "moneyness_pct": 0.08635097493036215,
           "moneyness_bucket": "+5%~+10%",
           "cash_secured_put_annualized_pct": -483.55,
-          "trade_time": "2026-12-24T08:42:16.529778+00:00",
+          "trade_time": "2026-12-24T08:53:52.054317+00:00",
           "contract_multiplier": 100
         },
         {
@@ -1673,7 +1584,7 @@
           "moneyness_pct": -0.10863509749303624,
           "moneyness_bucket": "-20%~-10%",
           "cash_secured_put_annualized_pct": 1.52,
-          "trade_time": "2026-12-24T08:42:16.529778+00:00",
+          "trade_time": "2026-12-24T08:53:52.054317+00:00",
           "contract_multiplier": 100
         },
         {
@@ -1697,31 +1608,7 @@
           "moneyness_pct": -0.02506963788300831,
           "moneyness_bucket": "-5%~+5%",
           "cash_secured_put_annualized_pct": 20.99,
-          "trade_time": "2026-12-24T08:45:45.593161+00:00",
-          "contract_multiplier": 100
-        },
-        {
-          "underlying_symbol": "HK.00700",
-          "contract_symbol": "HK.TCH270929P320000",
-          "display_symbol": "腾讯 270929 320.00 沽",
-          "chain_symbol": "HK.00700",
-          "option_type": "PUT",
-          "expiry_date": "2027-09-29",
-          "days_to_expiry": 279,
-          "strike_price": 320.0,
-          "last_price": 0.0,
-          "bid_price": 0.0,
-          "ask_price": 0.0,
-          "mid_price": null,
-          "volume": 0,
-          "open_interest": 4436,
-          "implied_volatility": null,
-          "delta": null,
-          "premium": 0.0,
-          "moneyness_pct": -0.10863509749303624,
-          "moneyness_bucket": "-20%~-10%",
-          "cash_secured_put_annualized_pct": 0.0,
-          "trade_time": "2026-12-24T08:50:04.339941+00:00",
+          "trade_time": "2026-12-24T08:57:00.520975+00:00",
           "contract_multiplier": 100
         },
         {
@@ -1745,7 +1632,7 @@
           "moneyness_pct": -0.0807799442896936,
           "moneyness_bucket": "-10%~-5%",
           "cash_secured_put_annualized_pct": 0.0,
-          "trade_time": "2026-12-24T08:48:34.973534+00:00",
+          "trade_time": "2026-12-24T08:59:38.113818+00:00",
           "contract_multiplier": 100
         },
         {
@@ -1769,31 +1656,7 @@
           "moneyness_pct": -0.10863509749303624,
           "moneyness_bucket": "-20%~-10%",
           "cash_secured_put_annualized_pct": 9.07,
-          "trade_time": "2026-12-24T08:47:05.228596+00:00",
-          "contract_multiplier": 100
-        },
-        {
-          "underlying_symbol": "HK.00700",
-          "contract_symbol": "HK.TCH270929P360000",
-          "display_symbol": "腾讯 270929 360.00 沽",
-          "chain_symbol": "HK.00700",
-          "option_type": "PUT",
-          "expiry_date": "2027-09-29",
-          "days_to_expiry": 279,
-          "strike_price": 360.0,
-          "last_price": 0.0,
-          "bid_price": 0.0,
-          "ask_price": 0.0,
-          "mid_price": null,
-          "volume": 0,
-          "open_interest": 3865,
-          "implied_volatility": null,
-          "delta": null,
-          "premium": 0.0,
-          "moneyness_pct": 0.0027855153203342198,
-          "moneyness_bucket": "-5%~+5%",
-          "cash_secured_put_annualized_pct": -0.36,
-          "trade_time": "2026-12-24T08:50:04.339941+00:00",
+          "trade_time": "2026-12-24T08:58:19.727922+00:00",
           "contract_multiplier": 100
         },
         {
@@ -1817,7 +1680,7 @@
           "moneyness_pct": 0.08635097493036215,
           "moneyness_bucket": "+5%~+10%",
           "cash_secured_put_annualized_pct": 10.01,
-          "trade_time": "2026-12-24T08:48:34.973534+00:00",
+          "trade_time": "2026-12-24T08:59:38.113818+00:00",
           "contract_multiplier": 100
         },
         {
@@ -1841,7 +1704,7 @@
           "moneyness_pct": 0.14206128133704743,
           "moneyness_bucket": "+10%~+20%",
           "cash_secured_put_annualized_pct": 5.85,
-          "trade_time": "2026-12-24T08:44:29.761291+00:00",
+          "trade_time": "2026-12-24T08:55:48.249372+00:00",
           "contract_multiplier": 100
         },
         {
@@ -1865,55 +1728,7 @@
           "moneyness_pct": 0.03064066852367686,
           "moneyness_bucket": "-5%~+5%",
           "cash_secured_put_annualized_pct": 23.34,
-          "trade_time": "2026-12-24T08:44:29.761291+00:00",
-          "contract_multiplier": 100
-        },
-        {
-          "underlying_symbol": "HK.00700",
-          "contract_symbol": "HK.TCH270929P340000",
-          "display_symbol": "腾讯 270929 340.00 沽",
-          "chain_symbol": "HK.00700",
-          "option_type": "PUT",
-          "expiry_date": "2027-09-29",
-          "days_to_expiry": 279,
-          "strike_price": 340.0,
-          "last_price": 0.0,
-          "bid_price": 0.0,
-          "ask_price": 0.0,
-          "mid_price": null,
-          "volume": 0,
-          "open_interest": 3095,
-          "implied_volatility": null,
-          "delta": null,
-          "premium": 0.0,
-          "moneyness_pct": -0.05292479108635095,
-          "moneyness_bucket": "-10%~-5%",
-          "cash_secured_put_annualized_pct": 0.0,
-          "trade_time": "2026-12-24T08:50:04.339941+00:00",
-          "contract_multiplier": 100
-        },
-        {
-          "underlying_symbol": "HK.00700",
-          "contract_symbol": "HK.TCH270929P330000",
-          "display_symbol": "腾讯 270929 330.00 沽",
-          "chain_symbol": "HK.00700",
-          "option_type": "PUT",
-          "expiry_date": "2027-09-29",
-          "days_to_expiry": 279,
-          "strike_price": 330.0,
-          "last_price": 24.35,
-          "bid_price": 0.0,
-          "ask_price": 0.0,
-          "mid_price": null,
-          "volume": 70,
-          "open_interest": 2930,
-          "implied_volatility": 0.32539999999999997,
-          "delta": null,
-          "premium": 24.35,
-          "moneyness_pct": -0.0807799442896936,
-          "moneyness_bucket": "-10%~-5%",
-          "cash_secured_put_annualized_pct": 9.65,
-          "trade_time": "2026-12-24T08:50:04.339941+00:00",
+          "trade_time": "2026-12-24T08:55:48.249372+00:00",
           "contract_multiplier": 100
         },
         {
@@ -1937,55 +1752,7 @@
           "moneyness_pct": -0.03899721448467963,
           "moneyness_bucket": "-5%~+5%",
           "cash_secured_put_annualized_pct": 1.06,
-          "trade_time": "2026-12-24T08:41:20.975045+00:00",
-          "contract_multiplier": 100
-        },
-        {
-          "underlying_symbol": "HK.00700",
-          "contract_symbol": "HK.TCH270929P350000",
-          "display_symbol": "腾讯 270929 350.00 沽",
-          "chain_symbol": "HK.00700",
-          "option_type": "PUT",
-          "expiry_date": "2027-09-29",
-          "days_to_expiry": 279,
-          "strike_price": 350.0,
-          "last_price": 33.28,
-          "bid_price": 0.0,
-          "ask_price": 0.0,
-          "mid_price": null,
-          "volume": 73,
-          "open_interest": 2239,
-          "implied_volatility": 0.3236,
-          "delta": null,
-          "premium": 33.28,
-          "moneyness_pct": -0.02506963788300831,
-          "moneyness_bucket": "-5%~+5%",
-          "cash_secured_put_annualized_pct": 12.44,
-          "trade_time": "2026-12-24T08:50:04.339941+00:00",
-          "contract_multiplier": 100
-        },
-        {
-          "underlying_symbol": "HK.00700",
-          "contract_symbol": "HK.TCH270929P390000",
-          "display_symbol": "腾讯 270929 390.00 沽",
-          "chain_symbol": "HK.00700",
-          "option_type": "PUT",
-          "expiry_date": "2027-09-29",
-          "days_to_expiry": 279,
-          "strike_price": 390.0,
-          "last_price": 0.0,
-          "bid_price": 0.0,
-          "ask_price": 0.0,
-          "mid_price": null,
-          "volume": 0,
-          "open_interest": 2220,
-          "implied_volatility": null,
-          "delta": null,
-          "premium": 0.0,
-          "moneyness_pct": 0.08635097493036215,
-          "moneyness_bucket": "+5%~+10%",
-          "cash_secured_put_annualized_pct": -10.4,
-          "trade_time": "2026-12-24T08:50:04.339941+00:00",
+          "trade_time": "2026-12-24T08:53:01.340967+00:00",
           "contract_multiplier": 100
         },
         {
@@ -2009,31 +1776,7 @@
           "moneyness_pct": 0.03064066852367686,
           "moneyness_bucket": "-5%~+5%",
           "cash_secured_put_annualized_pct": 19.89,
-          "trade_time": "2026-12-24T08:45:45.593161+00:00",
-          "contract_multiplier": 100
-        },
-        {
-          "underlying_symbol": "HK.00700",
-          "contract_symbol": "HK.TCH270929P370000",
-          "display_symbol": "腾讯 270929 370.00 沽",
-          "chain_symbol": "HK.00700",
-          "option_type": "PUT",
-          "expiry_date": "2027-09-29",
-          "days_to_expiry": 279,
-          "strike_price": 370.0,
-          "last_price": 0.0,
-          "bid_price": 0.0,
-          "ask_price": 0.0,
-          "mid_price": null,
-          "volume": 750,
-          "open_interest": 1873,
-          "implied_volatility": null,
-          "delta": null,
-          "premium": 0.0,
-          "moneyness_pct": 0.03064066852367686,
-          "moneyness_bucket": "-5%~+5%",
-          "cash_secured_put_annualized_pct": -3.89,
-          "trade_time": "2026-12-24T08:50:04.339941+00:00",
+          "trade_time": "2026-12-24T08:57:00.520975+00:00",
           "contract_multiplier": 100
         },
         {
@@ -2057,7 +1800,7 @@
           "moneyness_pct": 0.0027855153203342198,
           "moneyness_bucket": "-5%~+5%",
           "cash_secured_put_annualized_pct": 11.57,
-          "trade_time": "2026-12-24T08:51:21.822440+00:00",
+          "trade_time": "2026-12-24T09:01:08.710717+00:00",
           "contract_multiplier": 100
         },
         {
@@ -2081,7 +1824,7 @@
           "moneyness_pct": 0.0027855153203342198,
           "moneyness_bucket": "-5%~+5%",
           "cash_secured_put_annualized_pct": 25.91,
-          "trade_time": "2026-12-24T08:45:45.593161+00:00",
+          "trade_time": "2026-12-24T08:57:00.520975+00:00",
           "contract_multiplier": 100
         },
         {
@@ -2105,7 +1848,7 @@
           "moneyness_pct": -0.0807799442896936,
           "moneyness_bucket": "-10%~-5%",
           "cash_secured_put_annualized_pct": 11.43,
-          "trade_time": "2026-12-24T08:45:45.593161+00:00",
+          "trade_time": "2026-12-24T08:57:00.520975+00:00",
           "contract_multiplier": 100
         },
         {
@@ -2129,7 +1872,7 @@
           "moneyness_pct": -0.10863509749303624,
           "moneyness_bucket": "-20%~-10%",
           "cash_secured_put_annualized_pct": 8.02,
-          "trade_time": "2026-12-24T08:45:45.593161+00:00",
+          "trade_time": "2026-12-24T08:57:00.520975+00:00",
           "contract_multiplier": 100
         },
         {
@@ -2153,7 +1896,7 @@
           "moneyness_pct": 0.14206128133704743,
           "moneyness_bucket": "+10%~+20%",
           "cash_secured_put_annualized_pct": -72.07,
-          "trade_time": "2026-12-24T08:45:45.593161+00:00",
+          "trade_time": "2026-12-24T08:57:00.520975+00:00",
           "contract_multiplier": 100
         },
         {
@@ -2177,7 +1920,7 @@
           "moneyness_pct": -0.02506963788300831,
           "moneyness_bucket": "-5%~+5%",
           "cash_secured_put_annualized_pct": 3.13,
-          "trade_time": "2026-12-24T08:41:20.975045+00:00",
+          "trade_time": "2026-12-24T08:53:01.340967+00:00",
           "contract_multiplier": 100
         },
         {
@@ -2201,7 +1944,7 @@
           "moneyness_pct": 0.11420612813370479,
           "moneyness_bucket": "+10%~+20%",
           "cash_secured_put_annualized_pct": -59.38,
-          "trade_time": "2026-12-24T08:45:45.593161+00:00",
+          "trade_time": "2026-12-24T08:57:00.520975+00:00",
           "contract_multiplier": 100
         },
         {
@@ -2225,7 +1968,7 @@
           "moneyness_pct": 0.0027855153203342198,
           "moneyness_bucket": "-5%~+5%",
           "cash_secured_put_annualized_pct": 71.41,
-          "trade_time": "2026-12-24T08:43:35.015636+00:00",
+          "trade_time": "2026-12-24T08:55:03.642126+00:00",
           "contract_multiplier": 100
         },
         {
@@ -2249,7 +1992,7 @@
           "moneyness_pct": -0.05292479108635095,
           "moneyness_bucket": "-10%~-5%",
           "cash_secured_put_annualized_pct": 0.0,
-          "trade_time": "2026-12-24T08:41:20.975045+00:00",
+          "trade_time": "2026-12-24T08:53:01.340967+00:00",
           "contract_multiplier": 100
         },
         {
@@ -2273,7 +2016,7 @@
           "moneyness_pct": 0.03064066852367686,
           "moneyness_bucket": "-5%~+5%",
           "cash_secured_put_annualized_pct": -2.92,
-          "trade_time": "2026-12-24T08:51:21.822440+00:00",
+          "trade_time": "2026-12-24T09:01:08.710717+00:00",
           "contract_multiplier": 100
         },
         {
@@ -2297,7 +2040,7 @@
           "moneyness_pct": -0.13649025069637888,
           "moneyness_bucket": "-20%~-10%",
           "cash_secured_put_annualized_pct": 5.27,
-          "trade_time": "2026-12-24T08:45:45.593161+00:00",
+          "trade_time": "2026-12-24T08:57:00.520975+00:00",
           "contract_multiplier": 100
         },
         {
@@ -2321,7 +2064,7 @@
           "moneyness_pct": 0.058495821727019504,
           "moneyness_bucket": "+5%~+10%",
           "cash_secured_put_annualized_pct": 12.5,
-          "trade_time": "2026-12-24T08:45:45.593161+00:00",
+          "trade_time": "2026-12-24T08:57:00.520975+00:00",
           "contract_multiplier": 100
         },
         {
@@ -2345,7 +2088,7 @@
           "moneyness_pct": -0.02506963788300831,
           "moneyness_bucket": "-5%~+5%",
           "cash_secured_put_annualized_pct": 26.82,
-          "trade_time": "2026-12-24T08:43:35.015636+00:00",
+          "trade_time": "2026-12-24T08:55:03.642126+00:00",
           "contract_multiplier": 100
         },
         {
@@ -2369,7 +2112,7 @@
           "moneyness_pct": -0.06685236768802227,
           "moneyness_bucket": "-10%~-5%",
           "cash_secured_put_annualized_pct": 1.09,
-          "trade_time": "2026-12-24T08:41:20.975045+00:00",
+          "trade_time": "2026-12-24T08:53:01.340967+00:00",
           "contract_multiplier": 100
         },
         {
@@ -2393,7 +2136,7 @@
           "moneyness_pct": -0.011142061281337101,
           "moneyness_bucket": "-5%~+5%",
           "cash_secured_put_annualized_pct": 1.03,
-          "trade_time": "2026-12-24T08:41:20.975045+00:00",
+          "trade_time": "2026-12-24T08:53:01.340967+00:00",
           "contract_multiplier": 100
         },
         {
@@ -2417,7 +2160,7 @@
           "moneyness_pct": -0.0807799442896936,
           "moneyness_bucket": "-10%~-5%",
           "cash_secured_put_annualized_pct": 4.42,
-          "trade_time": "2026-12-24T08:41:20.975045+00:00",
+          "trade_time": "2026-12-24T08:53:01.340967+00:00",
           "contract_multiplier": 100
         },
         {
@@ -2441,7 +2184,7 @@
           "moneyness_pct": -0.02506963788300831,
           "moneyness_bucket": "-5%~+5%",
           "cash_secured_put_annualized_pct": 0.0,
-          "trade_time": "2026-12-24T08:51:21.822440+00:00",
+          "trade_time": "2026-12-24T09:01:08.710717+00:00",
           "contract_multiplier": 100
         },
         {
@@ -2465,7 +2208,7 @@
           "moneyness_pct": -0.05292479108635095,
           "moneyness_bucket": "-10%~-5%",
           "cash_secured_put_annualized_pct": 0.0,
-          "trade_time": "2026-12-24T08:51:21.822440+00:00",
+          "trade_time": "2026-12-24T09:01:08.710717+00:00",
           "contract_multiplier": 100
         },
         {
@@ -2489,7 +2232,7 @@
           "moneyness_pct": 0.0027855153203342198,
           "moneyness_bucket": "-5%~+5%",
           "cash_secured_put_annualized_pct": 20.28,
-          "trade_time": "2026-12-24T08:41:20.975045+00:00",
+          "trade_time": "2026-12-24T08:53:01.340967+00:00",
           "contract_multiplier": 100
         },
         {
@@ -2513,7 +2256,7 @@
           "moneyness_pct": -0.011142061281337101,
           "moneyness_bucket": "-5%~+5%",
           "cash_secured_put_annualized_pct": 44.36,
-          "trade_time": "2026-12-24T08:43:35.015636+00:00",
+          "trade_time": "2026-12-24T08:55:03.642126+00:00",
           "contract_multiplier": 100
         },
         {
@@ -2537,7 +2280,7 @@
           "moneyness_pct": -0.05292479108635095,
           "moneyness_bucket": "-10%~-5%",
           "cash_secured_put_annualized_pct": 6.44,
-          "trade_time": "2026-12-24T08:43:35.015636+00:00",
+          "trade_time": "2026-12-24T08:55:03.642126+00:00",
           "contract_multiplier": 100
         },
         {
@@ -2561,31 +2304,7 @@
           "moneyness_pct": 0.08635097493036215,
           "moneyness_bucket": "+5%~+10%",
           "cash_secured_put_annualized_pct": -46.05,
-          "trade_time": "2026-12-24T08:45:45.593161+00:00",
-          "contract_multiplier": 100
-        },
-        {
-          "underlying_symbol": "HK.00700",
-          "contract_symbol": "HK.TCH270929P310000",
-          "display_symbol": "腾讯 270929 310.00 沽",
-          "chain_symbol": "HK.00700",
-          "option_type": "PUT",
-          "expiry_date": "2027-09-29",
-          "days_to_expiry": 279,
-          "strike_price": 310.0,
-          "last_price": 0.0,
-          "bid_price": 0.0,
-          "ask_price": 0.0,
-          "mid_price": null,
-          "volume": 0,
-          "open_interest": 570,
-          "implied_volatility": null,
-          "delta": null,
-          "premium": 0.0,
-          "moneyness_pct": -0.13649025069637888,
-          "moneyness_bucket": "-20%~-10%",
-          "cash_secured_put_annualized_pct": 0.0,
-          "trade_time": "2026-12-24T08:50:04.339941+00:00",
+          "trade_time": "2026-12-24T08:57:00.520975+00:00",
           "contract_multiplier": 100
         },
         {
@@ -2609,7 +2328,7 @@
           "moneyness_pct": -0.03899721448467963,
           "moneyness_bucket": "-5%~+5%",
           "cash_secured_put_annualized_pct": 13.9,
-          "trade_time": "2026-12-24T08:43:35.015636+00:00",
+          "trade_time": "2026-12-24T08:55:03.642126+00:00",
           "contract_multiplier": 100
         },
         {
@@ -2633,7 +2352,7 @@
           "moneyness_pct": -0.10863509749303624,
           "moneyness_bucket": "-20%~-10%",
           "cash_secured_put_annualized_pct": 0.0,
-          "trade_time": "2026-12-24T08:51:21.822440+00:00",
+          "trade_time": "2026-12-24T09:01:08.710717+00:00",
           "contract_multiplier": 100
         },
         {
@@ -2657,7 +2376,7 @@
           "moneyness_pct": 0.01671309192200554,
           "moneyness_bucket": "-5%~+5%",
           "cash_secured_put_annualized_pct": 250.0,
-          "trade_time": "2026-12-24T08:41:20.975045+00:00",
+          "trade_time": "2026-12-24T08:53:01.340967+00:00",
           "contract_multiplier": 100
         },
         {
@@ -2681,7 +2400,7 @@
           "moneyness_pct": -0.10863509749303624,
           "moneyness_bucket": "-20%~-10%",
           "cash_secured_put_annualized_pct": 0.0,
-          "trade_time": "2026-12-24T08:41:20.975045+00:00",
+          "trade_time": "2026-12-24T08:53:01.340967+00:00",
           "contract_multiplier": 100
         },
         {
@@ -2705,7 +2424,7 @@
           "moneyness_pct": 0.058495821727019504,
           "moneyness_bucket": "+5%~+10%",
           "cash_secured_put_annualized_pct": -5.44,
-          "trade_time": "2026-12-24T08:51:21.822440+00:00",
+          "trade_time": "2026-12-24T09:01:08.710717+00:00",
           "contract_multiplier": 100
         },
         {
@@ -2729,7 +2448,7 @@
           "moneyness_pct": -0.09470752089136492,
           "moneyness_bucket": "-10%~-5%",
           "cash_secured_put_annualized_pct": 0.0,
-          "trade_time": "2026-12-24T08:41:20.975045+00:00",
+          "trade_time": "2026-12-24T08:53:01.340967+00:00",
           "contract_multiplier": 100
         },
         {
@@ -2753,7 +2472,7 @@
           "moneyness_pct": -0.0807799442896936,
           "moneyness_bucket": "-10%~-5%",
           "cash_secured_put_annualized_pct": 0.0,
-          "trade_time": "2026-12-24T08:51:21.822440+00:00",
+          "trade_time": "2026-12-24T09:01:08.710717+00:00",
           "contract_multiplier": 100
         },
         {
@@ -2777,7 +2496,7 @@
           "moneyness_pct": 0.08635097493036215,
           "moneyness_bucket": "+5%~+10%",
           "cash_secured_put_annualized_pct": -7.82,
-          "trade_time": "2026-12-24T08:51:21.822440+00:00",
+          "trade_time": "2026-12-24T09:01:08.710717+00:00",
           "contract_multiplier": 100
         },
         {
@@ -2801,7 +2520,7 @@
           "moneyness_pct": 0.11420612813370479,
           "moneyness_bucket": "+10%~+20%",
           "cash_secured_put_annualized_pct": -10.08,
-          "trade_time": "2026-12-24T08:51:21.822440+00:00",
+          "trade_time": "2026-12-24T09:01:08.710717+00:00",
           "contract_multiplier": 100
         },
         {
@@ -2825,7 +2544,7 @@
           "moneyness_pct": -0.06685236768802227,
           "moneyness_bucket": "-10%~-5%",
           "cash_secured_put_annualized_pct": 4.67,
-          "trade_time": "2026-12-24T08:43:35.015636+00:00",
+          "trade_time": "2026-12-24T08:55:03.642126+00:00",
           "contract_multiplier": 100
         },
         {
@@ -2849,7 +2568,7 @@
           "moneyness_pct": -0.13649025069637888,
           "moneyness_bucket": "-20%~-10%",
           "cash_secured_put_annualized_pct": 6.66,
-          "trade_time": "2026-12-24T08:51:21.822440+00:00",
+          "trade_time": "2026-12-24T09:01:08.710717+00:00",
           "contract_multiplier": 100
         },
         {
@@ -2873,7 +2592,7 @@
           "moneyness_pct": 0.058495821727019504,
           "moneyness_bucket": "+5%~+10%",
           "cash_secured_put_annualized_pct": -288.16,
-          "trade_time": "2026-12-24T08:43:35.015636+00:00",
+          "trade_time": "2026-12-24T08:55:03.642126+00:00",
           "contract_multiplier": 100
         },
         {
@@ -2897,7 +2616,7 @@
           "moneyness_pct": 0.01671309192200554,
           "moneyness_bucket": "-5%~+5%",
           "cash_secured_put_annualized_pct": -85.71,
-          "trade_time": "2026-12-24T08:43:35.015636+00:00",
+          "trade_time": "2026-12-24T08:55:03.642126+00:00",
           "contract_multiplier": 100
         },
         {
@@ -2921,7 +2640,7 @@
           "moneyness_pct": -0.13649025069637888,
           "moneyness_bucket": "-20%~-10%",
           "cash_secured_put_annualized_pct": 0.0,
-          "trade_time": "2026-12-24T08:41:20.975045+00:00",
+          "trade_time": "2026-12-24T08:53:01.340967+00:00",
           "contract_multiplier": 100
         },
         {
@@ -2945,7 +2664,7 @@
           "moneyness_pct": 0.03064066852367686,
           "moneyness_bucket": "-5%~+5%",
           "cash_secured_put_annualized_pct": 78.92,
-          "trade_time": "2026-12-24T08:41:20.975045+00:00",
+          "trade_time": "2026-12-24T08:53:01.340967+00:00",
           "contract_multiplier": 100
         },
         {
@@ -2969,7 +2688,7 @@
           "moneyness_pct": -0.09470752089136492,
           "moneyness_bucket": "-10%~-5%",
           "cash_secured_put_annualized_pct": 0.0,
-          "trade_time": "2026-12-24T08:43:35.015636+00:00",
+          "trade_time": "2026-12-24T08:55:03.642126+00:00",
           "contract_multiplier": 100
         },
         {
@@ -2993,7 +2712,7 @@
           "moneyness_pct": -0.12256267409470756,
           "moneyness_bucket": "-20%~-10%",
           "cash_secured_put_annualized_pct": 0.0,
-          "trade_time": "2026-12-24T08:41:20.975045+00:00",
+          "trade_time": "2026-12-24T08:53:01.340967+00:00",
           "contract_multiplier": 100
         },
         {
@@ -3017,7 +2736,7 @@
           "moneyness_pct": -0.10863509749303624,
           "moneyness_bucket": "-20%~-10%",
           "cash_secured_put_annualized_pct": 0.0,
-          "trade_time": "2026-12-24T08:43:35.015636+00:00",
+          "trade_time": "2026-12-24T08:55:03.642126+00:00",
           "contract_multiplier": 100
         },
         {
@@ -3041,7 +2760,7 @@
           "moneyness_pct": 0.14206128133704743,
           "moneyness_bucket": "+10%~+20%",
           "cash_secured_put_annualized_pct": -12.24,
-          "trade_time": "2026-12-24T08:51:21.822440+00:00",
+          "trade_time": "2026-12-24T09:01:08.710717+00:00",
           "contract_multiplier": 100
         },
         {
@@ -3065,7 +2784,7 @@
           "moneyness_pct": -0.0807799442896936,
           "moneyness_bucket": "-10%~-5%",
           "cash_secured_put_annualized_pct": 0.0,
-          "trade_time": "2026-12-24T08:43:35.015636+00:00",
+          "trade_time": "2026-12-24T08:55:03.642126+00:00",
           "contract_multiplier": 100
         },
         {
@@ -3089,7 +2808,7 @@
           "moneyness_pct": 0.04456824512534818,
           "moneyness_bucket": "-5%~+5%",
           "cash_secured_put_annualized_pct": -1557.33,
-          "trade_time": "2026-12-24T08:41:20.975045+00:00",
+          "trade_time": "2026-12-24T08:53:01.340967+00:00",
           "contract_multiplier": 100
         },
         {
@@ -3113,7 +2832,7 @@
           "moneyness_pct": 0.03064066852367686,
           "moneyness_bucket": "-5%~+5%",
           "cash_secured_put_annualized_pct": 52.99,
-          "trade_time": "2026-12-24T08:43:35.015636+00:00",
+          "trade_time": "2026-12-24T08:55:03.642126+00:00",
           "contract_multiplier": 100
         },
         {
@@ -3137,7 +2856,7 @@
           "moneyness_pct": -0.13649025069637888,
           "moneyness_bucket": "-20%~-10%",
           "cash_secured_put_annualized_pct": 0.0,
-          "trade_time": "2026-12-24T08:43:35.015636+00:00",
+          "trade_time": "2026-12-24T08:55:03.642126+00:00",
           "contract_multiplier": 100
         },
         {
@@ -3161,7 +2880,7 @@
           "moneyness_pct": -0.12256267409470756,
           "moneyness_bucket": "-20%~-10%",
           "cash_secured_put_annualized_pct": 0.0,
-          "trade_time": "2026-12-24T08:43:35.015636+00:00",
+          "trade_time": "2026-12-24T08:55:03.642126+00:00",
           "contract_multiplier": 100
         },
         {
@@ -3185,7 +2904,7 @@
           "moneyness_pct": 0.04456824512534818,
           "moneyness_bucket": "-5%~+5%",
           "cash_secured_put_annualized_pct": -222.48,
-          "trade_time": "2026-12-24T08:43:35.015636+00:00",
+          "trade_time": "2026-12-24T08:55:03.642126+00:00",
           "contract_multiplier": 100
         },
         {
@@ -3209,7 +2928,7 @@
           "moneyness_pct": 0.07242339832869082,
           "moneyness_bucket": "+5%~+10%",
           "cash_secured_put_annualized_pct": -352.13,
-          "trade_time": "2026-12-24T08:43:35.015636+00:00",
+          "trade_time": "2026-12-24T08:55:03.642126+00:00",
           "contract_multiplier": 100
         },
         {
@@ -3233,7 +2952,7 @@
           "moneyness_pct": 0.08635097493036215,
           "moneyness_bucket": "+5%~+10%",
           "cash_secured_put_annualized_pct": -414.47,
-          "trade_time": "2026-12-24T08:43:35.015636+00:00",
+          "trade_time": "2026-12-24T08:55:03.642126+00:00",
           "contract_multiplier": 100
         },
         {
@@ -3257,7 +2976,7 @@
           "moneyness_pct": 0.10027855153203347,
           "moneyness_bucket": "+10%~+20%",
           "cash_secured_put_annualized_pct": -475.23,
-          "trade_time": "2026-12-24T08:43:35.015636+00:00",
+          "trade_time": "2026-12-24T08:55:03.642126+00:00",
           "contract_multiplier": 100
         },
         {
@@ -3281,7 +3000,7 @@
           "moneyness_pct": 0.11420612813370479,
           "moneyness_bucket": "+10%~+20%",
           "cash_secured_put_annualized_pct": -534.46,
-          "trade_time": "2026-12-24T08:43:35.015636+00:00",
+          "trade_time": "2026-12-24T08:55:03.642126+00:00",
           "contract_multiplier": 100
         },
         {
@@ -3305,7 +3024,7 @@
           "moneyness_pct": 0.1281337047353761,
           "moneyness_bucket": "+10%~+20%",
           "cash_secured_put_annualized_pct": -592.24,
-          "trade_time": "2026-12-24T08:43:35.015636+00:00",
+          "trade_time": "2026-12-24T08:55:03.642126+00:00",
           "contract_multiplier": 100
         },
         {
@@ -3329,7 +3048,7 @@
           "moneyness_pct": 0.14206128133704743,
           "moneyness_bucket": "+10%~+20%",
           "cash_secured_put_annualized_pct": -648.61,
-          "trade_time": "2026-12-24T08:43:35.015636+00:00",
+          "trade_time": "2026-12-24T08:55:03.642126+00:00",
           "contract_multiplier": 100
         },
         {
@@ -3353,7 +3072,7 @@
           "moneyness_pct": 0.058495821727019504,
           "moneyness_bucket": "+5%~+10%",
           "cash_secured_put_annualized_pct": -2017.11,
-          "trade_time": "2026-12-24T08:41:20.975045+00:00",
+          "trade_time": "2026-12-24T08:53:01.340967+00:00",
           "contract_multiplier": 100
         },
         {
@@ -3377,7 +3096,7 @@
           "moneyness_pct": 0.07242339832869082,
           "moneyness_bucket": "+5%~+10%",
           "cash_secured_put_annualized_pct": -2464.94,
-          "trade_time": "2026-12-24T08:41:20.975045+00:00",
+          "trade_time": "2026-12-24T08:53:01.340967+00:00",
           "contract_multiplier": 100
         },
         {
@@ -3401,7 +3120,7 @@
           "moneyness_pct": 0.08635097493036215,
           "moneyness_bucket": "+5%~+10%",
           "cash_secured_put_annualized_pct": -2901.28,
-          "trade_time": "2026-12-24T08:41:20.975045+00:00",
+          "trade_time": "2026-12-24T08:53:01.340967+00:00",
           "contract_multiplier": 100
         },
         {
@@ -3425,7 +3144,7 @@
           "moneyness_pct": 0.10027855153203347,
           "moneyness_bucket": "+10%~+20%",
           "cash_secured_put_annualized_pct": -3326.58,
-          "trade_time": "2026-12-24T08:41:20.975045+00:00",
+          "trade_time": "2026-12-24T08:53:01.340967+00:00",
           "contract_multiplier": 100
         },
         {
@@ -3449,7 +3168,7 @@
           "moneyness_pct": 0.11420612813370479,
           "moneyness_bucket": "+10%~+20%",
           "cash_secured_put_annualized_pct": -3741.25,
-          "trade_time": "2026-12-24T08:41:20.975045+00:00",
+          "trade_time": "2026-12-24T08:53:01.340967+00:00",
           "contract_multiplier": 100
         },
         {
@@ -3473,7 +3192,7 @@
           "moneyness_pct": 0.1281337047353761,
           "moneyness_bucket": "+10%~+20%",
           "cash_secured_put_annualized_pct": -4145.68,
-          "trade_time": "2026-12-24T08:41:20.975045+00:00",
+          "trade_time": "2026-12-24T08:53:01.340967+00:00",
           "contract_multiplier": 100
         },
         {
@@ -3497,7 +3216,7 @@
           "moneyness_pct": 0.14206128133704743,
           "moneyness_bucket": "+10%~+20%",
           "cash_secured_put_annualized_pct": -4540.24,
-          "trade_time": "2026-12-24T08:41:20.975045+00:00",
+          "trade_time": "2026-12-24T08:53:01.340967+00:00",
           "contract_multiplier": 100
         }
       ],
@@ -3548,7 +3267,7 @@
           0.0027855153203342198,
           "-5%~+5%",
           22.87,
-          "2026-12-24T08:47:05.228596+00:00",
+          "2026-12-24T08:58:19.727922+00:00",
           100
         ],
         [
@@ -3572,7 +3291,7 @@
           0.14206128133704743,
           "+10%~+20%",
           -47.29,
-          "2026-12-24T08:47:05.228596+00:00",
+          "2026-12-24T08:58:19.727922+00:00",
           100
         ],
         [
@@ -3596,7 +3315,7 @@
           -0.02506963788300831,
           "-5%~+5%",
           18.93,
-          "2026-12-24T08:47:05.228596+00:00",
+          "2026-12-24T08:58:19.727922+00:00",
           100
         ],
         [
@@ -3620,7 +3339,7 @@
           -0.02506963788300831,
           "-5%~+5%",
           22.6,
-          "2026-12-24T08:42:16.529778+00:00",
+          "2026-12-24T08:53:52.054317+00:00",
           100
         ],
         [
@@ -3644,7 +3363,7 @@
           0.11420612813370479,
           "+10%~+20%",
           -38.97,
-          "2026-12-24T08:47:05.228596+00:00",
+          "2026-12-24T08:58:19.727922+00:00",
           100
         ],
         [
@@ -3668,7 +3387,7 @@
           -0.05292479108635095,
           "-10%~-5%",
           6.26,
-          "2026-12-24T08:42:16.529778+00:00",
+          "2026-12-24T08:53:52.054317+00:00",
           100
         ],
         [
@@ -3692,7 +3411,7 @@
           -0.02506963788300831,
           "-5%~+5%",
           25.33,
-          "2026-12-24T08:44:29.761291+00:00",
+          "2026-12-24T08:55:48.249372+00:00",
           100
         ],
         [
@@ -3716,7 +3435,7 @@
           -0.10863509749303624,
           "-20%~-10%",
           6.49,
-          "2026-12-24T08:44:29.761291+00:00",
+          "2026-12-24T08:55:48.249372+00:00",
           100
         ],
         [
@@ -3740,7 +3459,7 @@
           -0.13649025069637888,
           "-20%~-10%",
           1.18,
-          "2026-12-24T08:42:16.529778+00:00",
+          "2026-12-24T08:53:52.054317+00:00",
           100
         ],
         [
@@ -3764,7 +3483,7 @@
           -0.02506963788300831,
           "-5%~+5%",
           15.72,
-          "2026-12-24T08:48:34.973534+00:00",
+          "2026-12-24T08:59:38.113818+00:00",
           100
         ],
         [
@@ -3788,7 +3507,7 @@
           0.03064066852367686,
           "-5%~+5%",
           27.95,
-          "2026-12-24T08:42:16.529778+00:00",
+          "2026-12-24T08:53:52.054317+00:00",
           100
         ],
         [
@@ -3812,7 +3531,7 @@
           0.058495821727019504,
           "+5%~+10%",
           9.45,
-          "2026-12-24T08:42:16.529778+00:00",
+          "2026-12-24T08:53:52.054317+00:00",
           100
         ],
         [
@@ -3836,7 +3555,7 @@
           0.11420612813370479,
           "+10%~+20%",
           -623.54,
-          "2026-12-24T08:42:16.529778+00:00",
+          "2026-12-24T08:53:52.054317+00:00",
           100
         ],
         [
@@ -3860,7 +3579,7 @@
           -0.05292479108635095,
           "-10%~-5%",
           0.0,
-          "2026-12-24T08:48:34.973534+00:00",
+          "2026-12-24T08:59:38.113818+00:00",
           100
         ],
         [
@@ -3884,7 +3603,7 @@
           -0.13649025069637888,
           "-20%~-10%",
           6.89,
-          "2026-12-24T08:47:05.228596+00:00",
+          "2026-12-24T08:58:19.727922+00:00",
           100
         ],
         [
@@ -3908,7 +3627,7 @@
           0.058495821727019504,
           "+5%~+10%",
           13.74,
-          "2026-12-24T08:47:05.228596+00:00",
+          "2026-12-24T08:58:19.727922+00:00",
           100
         ],
         [
@@ -3932,7 +3651,7 @@
           0.058495821727019504,
           "+5%~+10%",
           12.34,
-          "2026-12-24T08:48:34.973534+00:00",
+          "2026-12-24T08:59:38.113818+00:00",
           100
         ],
         [
@@ -3956,7 +3675,7 @@
           -0.13649025069637888,
           "-20%~-10%",
           7.93,
-          "2026-12-24T08:48:34.973534+00:00",
+          "2026-12-24T08:59:38.113818+00:00",
           100
         ],
         [
@@ -3980,7 +3699,7 @@
           0.0027855153203342198,
           "-5%~+5%",
           -0.54,
-          "2026-12-24T08:48:34.973534+00:00",
+          "2026-12-24T08:59:38.113818+00:00",
           100
         ],
         [
@@ -4004,7 +3723,7 @@
           -0.05292479108635095,
           "-10%~-5%",
           14.87,
-          "2026-12-24T08:47:05.228596+00:00",
+          "2026-12-24T08:58:19.727922+00:00",
           100
         ],
         [
@@ -4028,7 +3747,7 @@
           0.03064066852367686,
           "-5%~+5%",
           18.21,
-          "2026-12-24T08:47:05.228596+00:00",
+          "2026-12-24T08:58:19.727922+00:00",
           100
         ],
         [
@@ -4052,7 +3771,7 @@
           0.08635097493036215,
           "+5%~+10%",
           10.7,
-          "2026-12-24T08:44:29.761291+00:00",
+          "2026-12-24T08:55:48.249372+00:00",
           100
         ],
         [
@@ -4076,7 +3795,7 @@
           0.14206128133704743,
           "+10%~+20%",
           26.71,
-          "2026-12-24T08:42:16.529778+00:00",
+          "2026-12-24T08:53:52.054317+00:00",
           100
         ],
         [
@@ -4100,7 +3819,7 @@
           0.03064066852367686,
           "-5%~+5%",
           14.51,
-          "2026-12-24T08:48:34.973534+00:00",
+          "2026-12-24T08:59:38.113818+00:00",
           100
         ],
         [
@@ -4124,7 +3843,7 @@
           0.0027855153203342198,
           "-5%~+5%",
           36.36,
-          "2026-12-24T08:44:29.761291+00:00",
+          "2026-12-24T08:55:48.249372+00:00",
           100
         ],
         [
@@ -4148,7 +3867,7 @@
           -0.0807799442896936,
           "-10%~-5%",
           2.58,
-          "2026-12-24T08:42:16.529778+00:00",
+          "2026-12-24T08:53:52.054317+00:00",
           100
         ],
         [
@@ -4172,7 +3891,7 @@
           0.08635097493036215,
           "+5%~+10%",
           -30.22,
-          "2026-12-24T08:47:05.228596+00:00",
+          "2026-12-24T08:58:19.727922+00:00",
           100
         ],
         [
@@ -4196,7 +3915,7 @@
           -0.13649025069637888,
           "-20%~-10%",
           4.07,
-          "2026-12-24T08:44:29.761291+00:00",
+          "2026-12-24T08:55:48.249372+00:00",
           100
         ],
         [
@@ -4220,7 +3939,7 @@
           0.058495821727019504,
           "+5%~+10%",
           14.41,
-          "2026-12-24T08:44:29.761291+00:00",
+          "2026-12-24T08:55:48.249372+00:00",
           100
         ],
         [
@@ -4244,7 +3963,7 @@
           -0.0807799442896936,
           "-10%~-5%",
           10.11,
-          "2026-12-24T08:44:29.761291+00:00",
+          "2026-12-24T08:55:48.249372+00:00",
           100
         ],
         [
@@ -4268,7 +3987,7 @@
           -0.05292479108635095,
           "-10%~-5%",
           16.19,
-          "2026-12-24T08:45:45.593161+00:00",
+          "2026-12-24T08:57:00.520975+00:00",
           100
         ],
         [
@@ -4292,7 +4011,7 @@
           0.0027855153203342198,
           "-5%~+5%",
           66.75,
-          "2026-12-24T08:42:16.529778+00:00",
+          "2026-12-24T08:53:52.054317+00:00",
           100
         ],
         [
@@ -4316,31 +4035,7 @@
           0.11420612813370479,
           "+10%~+20%",
           6.52,
-          "2026-12-24T08:44:29.761291+00:00",
-          100
-        ],
-        [
-          "HK.00700",
-          "HK.TCH270929P380000",
-          "腾讯 270929 380.00 沽",
-          "HK.00700",
-          "PUT",
-          "2027-09-29",
-          279,
-          380.0,
-          0.0,
-          0.0,
-          0.0,
-          null,
-          0,
-          5552,
-          null,
-          null,
-          0.0,
-          0.058495821727019504,
-          "+5%~+10%",
-          -7.23,
-          "2026-12-24T08:50:04.339941+00:00",
+          "2026-12-24T08:55:48.249372+00:00",
           100
         ],
         [
@@ -4364,7 +4059,7 @@
           -0.10863509749303624,
           "-20%~-10%",
           0.0,
-          "2026-12-24T08:48:34.973534+00:00",
+          "2026-12-24T08:59:38.113818+00:00",
           100
         ],
         [
@@ -4388,7 +4083,7 @@
           -0.0807799442896936,
           "-10%~-5%",
           0.0,
-          "2026-12-24T08:47:05.228596+00:00",
+          "2026-12-24T08:58:19.727922+00:00",
           100
         ],
         [
@@ -4412,7 +4107,7 @@
           -0.05292479108635095,
           "-10%~-5%",
           16.23,
-          "2026-12-24T08:44:29.761291+00:00",
+          "2026-12-24T08:55:48.249372+00:00",
           100
         ],
         [
@@ -4436,31 +4131,7 @@
           0.11420612813370479,
           "+10%~+20%",
           -20.01,
-          "2026-12-24T08:48:34.973534+00:00",
-          100
-        ],
-        [
-          "HK.00700",
-          "HK.TCH270929P410000",
-          "腾讯 270929 410.00 沽",
-          "HK.00700",
-          "PUT",
-          "2027-09-29",
-          279,
-          410.0,
-          0.0,
-          0.0,
-          0.0,
-          null,
-          0,
-          4912,
-          null,
-          null,
-          0.0,
-          0.14206128133704743,
-          "+10%~+20%",
-          -16.27,
-          "2026-12-24T08:50:04.339941+00:00",
+          "2026-12-24T08:59:38.113818+00:00",
           100
         ],
         [
@@ -4484,31 +4155,7 @@
           0.14206128133704743,
           "+10%~+20%",
           -24.28,
-          "2026-12-24T08:48:34.973534+00:00",
-          100
-        ],
-        [
-          "HK.00700",
-          "HK.TCH270929P400000",
-          "腾讯 270929 400.00 沽",
-          "HK.00700",
-          "PUT",
-          "2027-09-29",
-          279,
-          400.0,
-          63.77,
-          0.0,
-          0.0,
-          null,
-          3,
-          4666,
-          0.3272,
-          null,
-          63.77,
-          0.11420612813370479,
-          "+10%~+20%",
-          7.45,
-          "2026-12-24T08:50:04.339941+00:00",
+          "2026-12-24T08:59:38.113818+00:00",
           100
         ],
         [
@@ -4532,7 +4179,7 @@
           0.08635097493036215,
           "+5%~+10%",
           -483.55,
-          "2026-12-24T08:42:16.529778+00:00",
+          "2026-12-24T08:53:52.054317+00:00",
           100
         ],
         [
@@ -4556,7 +4203,7 @@
           -0.10863509749303624,
           "-20%~-10%",
           1.52,
-          "2026-12-24T08:42:16.529778+00:00",
+          "2026-12-24T08:53:52.054317+00:00",
           100
         ],
         [
@@ -4580,31 +4227,7 @@
           -0.02506963788300831,
           "-5%~+5%",
           20.99,
-          "2026-12-24T08:45:45.593161+00:00",
-          100
-        ],
-        [
-          "HK.00700",
-          "HK.TCH270929P320000",
-          "腾讯 270929 320.00 沽",
-          "HK.00700",
-          "PUT",
-          "2027-09-29",
-          279,
-          320.0,
-          0.0,
-          0.0,
-          0.0,
-          null,
-          0,
-          4436,
-          null,
-          null,
-          0.0,
-          -0.10863509749303624,
-          "-20%~-10%",
-          0.0,
-          "2026-12-24T08:50:04.339941+00:00",
+          "2026-12-24T08:57:00.520975+00:00",
           100
         ],
         [
@@ -4628,7 +4251,7 @@
           -0.0807799442896936,
           "-10%~-5%",
           0.0,
-          "2026-12-24T08:48:34.973534+00:00",
+          "2026-12-24T08:59:38.113818+00:00",
           100
         ],
         [
@@ -4652,31 +4275,7 @@
           -0.10863509749303624,
           "-20%~-10%",
           9.07,
-          "2026-12-24T08:47:05.228596+00:00",
-          100
-        ],
-        [
-          "HK.00700",
-          "HK.TCH270929P360000",
-          "腾讯 270929 360.00 沽",
-          "HK.00700",
-          "PUT",
-          "2027-09-29",
-          279,
-          360.0,
-          0.0,
-          0.0,
-          0.0,
-          null,
-          0,
-          3865,
-          null,
-          null,
-          0.0,
-          0.0027855153203342198,
-          "-5%~+5%",
-          -0.36,
-          "2026-12-24T08:50:04.339941+00:00",
+          "2026-12-24T08:58:19.727922+00:00",
           100
         ],
         [
@@ -4700,7 +4299,7 @@
           0.08635097493036215,
           "+5%~+10%",
           10.01,
-          "2026-12-24T08:48:34.973534+00:00",
+          "2026-12-24T08:59:38.113818+00:00",
           100
         ],
         [
@@ -4724,7 +4323,7 @@
           0.14206128133704743,
           "+10%~+20%",
           5.85,
-          "2026-12-24T08:44:29.761291+00:00",
+          "2026-12-24T08:55:48.249372+00:00",
           100
         ],
         [
@@ -4748,55 +4347,7 @@
           0.03064066852367686,
           "-5%~+5%",
           23.34,
-          "2026-12-24T08:44:29.761291+00:00",
-          100
-        ],
-        [
-          "HK.00700",
-          "HK.TCH270929P340000",
-          "腾讯 270929 340.00 沽",
-          "HK.00700",
-          "PUT",
-          "2027-09-29",
-          279,
-          340.0,
-          0.0,
-          0.0,
-          0.0,
-          null,
-          0,
-          3095,
-          null,
-          null,
-          0.0,
-          -0.05292479108635095,
-          "-10%~-5%",
-          0.0,
-          "2026-12-24T08:50:04.339941+00:00",
-          100
-        ],
-        [
-          "HK.00700",
-          "HK.TCH270929P330000",
-          "腾讯 270929 330.00 沽",
-          "HK.00700",
-          "PUT",
-          "2027-09-29",
-          279,
-          330.0,
-          24.35,
-          0.0,
-          0.0,
-          null,
-          70,
-          2930,
-          0.32539999999999997,
-          null,
-          24.35,
-          -0.0807799442896936,
-          "-10%~-5%",
-          9.65,
-          "2026-12-24T08:50:04.339941+00:00",
+          "2026-12-24T08:55:48.249372+00:00",
           100
         ],
         [
@@ -4820,55 +4371,7 @@
           -0.03899721448467963,
           "-5%~+5%",
           1.06,
-          "2026-12-24T08:41:20.975045+00:00",
-          100
-        ],
-        [
-          "HK.00700",
-          "HK.TCH270929P350000",
-          "腾讯 270929 350.00 沽",
-          "HK.00700",
-          "PUT",
-          "2027-09-29",
-          279,
-          350.0,
-          33.28,
-          0.0,
-          0.0,
-          null,
-          73,
-          2239,
-          0.3236,
-          null,
-          33.28,
-          -0.02506963788300831,
-          "-5%~+5%",
-          12.44,
-          "2026-12-24T08:50:04.339941+00:00",
-          100
-        ],
-        [
-          "HK.00700",
-          "HK.TCH270929P390000",
-          "腾讯 270929 390.00 沽",
-          "HK.00700",
-          "PUT",
-          "2027-09-29",
-          279,
-          390.0,
-          0.0,
-          0.0,
-          0.0,
-          null,
-          0,
-          2220,
-          null,
-          null,
-          0.0,
-          0.08635097493036215,
-          "+5%~+10%",
-          -10.4,
-          "2026-12-24T08:50:04.339941+00:00",
+          "2026-12-24T08:53:01.340967+00:00",
           100
         ],
         [
@@ -4892,31 +4395,7 @@
           0.03064066852367686,
           "-5%~+5%",
           19.89,
-          "2026-12-24T08:45:45.593161+00:00",
-          100
-        ],
-        [
-          "HK.00700",
-          "HK.TCH270929P370000",
-          "腾讯 270929 370.00 沽",
-          "HK.00700",
-          "PUT",
-          "2027-09-29",
-          279,
-          370.0,
-          0.0,
-          0.0,
-          0.0,
-          null,
-          750,
-          1873,
-          null,
-          null,
-          0.0,
-          0.03064066852367686,
-          "-5%~+5%",
-          -3.89,
-          "2026-12-24T08:50:04.339941+00:00",
+          "2026-12-24T08:57:00.520975+00:00",
           100
         ],
         [
@@ -4940,7 +4419,7 @@
           0.0027855153203342198,
           "-5%~+5%",
           11.57,
-          "2026-12-24T08:51:21.822440+00:00",
+          "2026-12-24T09:01:08.710717+00:00",
           100
         ],
         [
@@ -4964,7 +4443,7 @@
           0.0027855153203342198,
           "-5%~+5%",
           25.91,
-          "2026-12-24T08:45:45.593161+00:00",
+          "2026-12-24T08:57:00.520975+00:00",
           100
         ],
         [
@@ -4988,7 +4467,7 @@
           -0.0807799442896936,
           "-10%~-5%",
           11.43,
-          "2026-12-24T08:45:45.593161+00:00",
+          "2026-12-24T08:57:00.520975+00:00",
           100
         ],
         [
@@ -5012,7 +4491,7 @@
           -0.10863509749303624,
           "-20%~-10%",
           8.02,
-          "2026-12-24T08:45:45.593161+00:00",
+          "2026-12-24T08:57:00.520975+00:00",
           100
         ],
         [
@@ -5036,7 +4515,7 @@
           0.14206128133704743,
           "+10%~+20%",
           -72.07,
-          "2026-12-24T08:45:45.593161+00:00",
+          "2026-12-24T08:57:00.520975+00:00",
           100
         ],
         [
@@ -5060,7 +4539,7 @@
           -0.02506963788300831,
           "-5%~+5%",
           3.13,
-          "2026-12-24T08:41:20.975045+00:00",
+          "2026-12-24T08:53:01.340967+00:00",
           100
         ],
         [
@@ -5084,7 +4563,7 @@
           0.11420612813370479,
           "+10%~+20%",
           -59.38,
-          "2026-12-24T08:45:45.593161+00:00",
+          "2026-12-24T08:57:00.520975+00:00",
           100
         ],
         [
@@ -5108,7 +4587,7 @@
           0.0027855153203342198,
           "-5%~+5%",
           71.41,
-          "2026-12-24T08:43:35.015636+00:00",
+          "2026-12-24T08:55:03.642126+00:00",
           100
         ],
         [
@@ -5132,7 +4611,7 @@
           -0.05292479108635095,
           "-10%~-5%",
           0.0,
-          "2026-12-24T08:41:20.975045+00:00",
+          "2026-12-24T08:53:01.340967+00:00",
           100
         ],
         [
@@ -5156,7 +4635,7 @@
           0.03064066852367686,
           "-5%~+5%",
           -2.92,
-          "2026-12-24T08:51:21.822440+00:00",
+          "2026-12-24T09:01:08.710717+00:00",
           100
         ],
         [
@@ -5180,7 +4659,7 @@
           -0.13649025069637888,
           "-20%~-10%",
           5.27,
-          "2026-12-24T08:45:45.593161+00:00",
+          "2026-12-24T08:57:00.520975+00:00",
           100
         ],
         [
@@ -5204,7 +4683,7 @@
           0.058495821727019504,
           "+5%~+10%",
           12.5,
-          "2026-12-24T08:45:45.593161+00:00",
+          "2026-12-24T08:57:00.520975+00:00",
           100
         ],
         [
@@ -5228,7 +4707,7 @@
           -0.02506963788300831,
           "-5%~+5%",
           26.82,
-          "2026-12-24T08:43:35.015636+00:00",
+          "2026-12-24T08:55:03.642126+00:00",
           100
         ],
         [
@@ -5252,7 +4731,7 @@
           -0.06685236768802227,
           "-10%~-5%",
           1.09,
-          "2026-12-24T08:41:20.975045+00:00",
+          "2026-12-24T08:53:01.340967+00:00",
           100
         ],
         [
@@ -5276,7 +4755,7 @@
           -0.011142061281337101,
           "-5%~+5%",
           1.03,
-          "2026-12-24T08:41:20.975045+00:00",
+          "2026-12-24T08:53:01.340967+00:00",
           100
         ],
         [
@@ -5300,7 +4779,7 @@
           -0.0807799442896936,
           "-10%~-5%",
           4.42,
-          "2026-12-24T08:41:20.975045+00:00",
+          "2026-12-24T08:53:01.340967+00:00",
           100
         ],
         [
@@ -5324,7 +4803,7 @@
           -0.02506963788300831,
           "-5%~+5%",
           0.0,
-          "2026-12-24T08:51:21.822440+00:00",
+          "2026-12-24T09:01:08.710717+00:00",
           100
         ],
         [
@@ -5348,7 +4827,7 @@
           -0.05292479108635095,
           "-10%~-5%",
           0.0,
-          "2026-12-24T08:51:21.822440+00:00",
+          "2026-12-24T09:01:08.710717+00:00",
           100
         ],
         [
@@ -5372,7 +4851,7 @@
           0.0027855153203342198,
           "-5%~+5%",
           20.28,
-          "2026-12-24T08:41:20.975045+00:00",
+          "2026-12-24T08:53:01.340967+00:00",
           100
         ],
         [
@@ -5396,7 +4875,7 @@
           -0.011142061281337101,
           "-5%~+5%",
           44.36,
-          "2026-12-24T08:43:35.015636+00:00",
+          "2026-12-24T08:55:03.642126+00:00",
           100
         ],
         [
@@ -5420,7 +4899,7 @@
           -0.05292479108635095,
           "-10%~-5%",
           6.44,
-          "2026-12-24T08:43:35.015636+00:00",
+          "2026-12-24T08:55:03.642126+00:00",
           100
         ],
         [
@@ -5444,31 +4923,7 @@
           0.08635097493036215,
           "+5%~+10%",
           -46.05,
-          "2026-12-24T08:45:45.593161+00:00",
-          100
-        ],
-        [
-          "HK.00700",
-          "HK.TCH270929P310000",
-          "腾讯 270929 310.00 沽",
-          "HK.00700",
-          "PUT",
-          "2027-09-29",
-          279,
-          310.0,
-          0.0,
-          0.0,
-          0.0,
-          null,
-          0,
-          570,
-          null,
-          null,
-          0.0,
-          -0.13649025069637888,
-          "-20%~-10%",
-          0.0,
-          "2026-12-24T08:50:04.339941+00:00",
+          "2026-12-24T08:57:00.520975+00:00",
           100
         ],
         [
@@ -5492,7 +4947,7 @@
           -0.03899721448467963,
           "-5%~+5%",
           13.9,
-          "2026-12-24T08:43:35.015636+00:00",
+          "2026-12-24T08:55:03.642126+00:00",
           100
         ],
         [
@@ -5516,7 +4971,7 @@
           -0.10863509749303624,
           "-20%~-10%",
           0.0,
-          "2026-12-24T08:51:21.822440+00:00",
+          "2026-12-24T09:01:08.710717+00:00",
           100
         ],
         [
@@ -5540,7 +4995,7 @@
           0.01671309192200554,
           "-5%~+5%",
           250.0,
-          "2026-12-24T08:41:20.975045+00:00",
+          "2026-12-24T08:53:01.340967+00:00",
           100
         ],
         [
@@ -5564,7 +5019,7 @@
           -0.10863509749303624,
           "-20%~-10%",
           0.0,
-          "2026-12-24T08:41:20.975045+00:00",
+          "2026-12-24T08:53:01.340967+00:00",
           100
         ],
         [
@@ -5588,7 +5043,7 @@
           0.058495821727019504,
           "+5%~+10%",
           -5.44,
-          "2026-12-24T08:51:21.822440+00:00",
+          "2026-12-24T09:01:08.710717+00:00",
           100
         ],
         [
@@ -5612,7 +5067,7 @@
           -0.09470752089136492,
           "-10%~-5%",
           0.0,
-          "2026-12-24T08:41:20.975045+00:00",
+          "2026-12-24T08:53:01.340967+00:00",
           100
         ],
         [
@@ -5636,7 +5091,7 @@
           -0.0807799442896936,
           "-10%~-5%",
           0.0,
-          "2026-12-24T08:51:21.822440+00:00",
+          "2026-12-24T09:01:08.710717+00:00",
           100
         ],
         [
@@ -5660,7 +5115,7 @@
           0.08635097493036215,
           "+5%~+10%",
           -7.82,
-          "2026-12-24T08:51:21.822440+00:00",
+          "2026-12-24T09:01:08.710717+00:00",
           100
         ],
         [
@@ -5684,7 +5139,7 @@
           0.11420612813370479,
           "+10%~+20%",
           -10.08,
-          "2026-12-24T08:51:21.822440+00:00",
+          "2026-12-24T09:01:08.710717+00:00",
           100
         ],
         [
@@ -5708,7 +5163,7 @@
           -0.06685236768802227,
           "-10%~-5%",
           4.67,
-          "2026-12-24T08:43:35.015636+00:00",
+          "2026-12-24T08:55:03.642126+00:00",
           100
         ],
         [
@@ -5732,7 +5187,7 @@
           -0.13649025069637888,
           "-20%~-10%",
           6.66,
-          "2026-12-24T08:51:21.822440+00:00",
+          "2026-12-24T09:01:08.710717+00:00",
           100
         ],
         [
@@ -5756,7 +5211,7 @@
           0.058495821727019504,
           "+5%~+10%",
           -288.16,
-          "2026-12-24T08:43:35.015636+00:00",
+          "2026-12-24T08:55:03.642126+00:00",
           100
         ],
         [
@@ -5780,7 +5235,7 @@
           0.01671309192200554,
           "-5%~+5%",
           -85.71,
-          "2026-12-24T08:43:35.015636+00:00",
+          "2026-12-24T08:55:03.642126+00:00",
           100
         ],
         [
@@ -5804,7 +5259,7 @@
           -0.13649025069637888,
           "-20%~-10%",
           0.0,
-          "2026-12-24T08:41:20.975045+00:00",
+          "2026-12-24T08:53:01.340967+00:00",
           100
         ],
         [
@@ -5828,7 +5283,7 @@
           0.03064066852367686,
           "-5%~+5%",
           78.92,
-          "2026-12-24T08:41:20.975045+00:00",
+          "2026-12-24T08:53:01.340967+00:00",
           100
         ],
         [
@@ -5852,7 +5307,7 @@
           -0.09470752089136492,
           "-10%~-5%",
           0.0,
-          "2026-12-24T08:43:35.015636+00:00",
+          "2026-12-24T08:55:03.642126+00:00",
           100
         ],
         [
@@ -5876,7 +5331,7 @@
           -0.12256267409470756,
           "-20%~-10%",
           0.0,
-          "2026-12-24T08:41:20.975045+00:00",
+          "2026-12-24T08:53:01.340967+00:00",
           100
         ],
         [
@@ -5900,7 +5355,7 @@
           -0.10863509749303624,
           "-20%~-10%",
           0.0,
-          "2026-12-24T08:43:35.015636+00:00",
+          "2026-12-24T08:55:03.642126+00:00",
           100
         ],
         [
@@ -5924,7 +5379,7 @@
           0.14206128133704743,
           "+10%~+20%",
           -12.24,
-          "2026-12-24T08:51:21.822440+00:00",
+          "2026-12-24T09:01:08.710717+00:00",
           100
         ],
         [
@@ -5948,7 +5403,7 @@
           -0.0807799442896936,
           "-10%~-5%",
           0.0,
-          "2026-12-24T08:43:35.015636+00:00",
+          "2026-12-24T08:55:03.642126+00:00",
           100
         ],
         [
@@ -5972,7 +5427,7 @@
           0.04456824512534818,
           "-5%~+5%",
           -1557.33,
-          "2026-12-24T08:41:20.975045+00:00",
+          "2026-12-24T08:53:01.340967+00:00",
           100
         ],
         [
@@ -5996,7 +5451,7 @@
           0.03064066852367686,
           "-5%~+5%",
           52.99,
-          "2026-12-24T08:43:35.015636+00:00",
+          "2026-12-24T08:55:03.642126+00:00",
           100
         ],
         [
@@ -6020,7 +5475,7 @@
           -0.13649025069637888,
           "-20%~-10%",
           0.0,
-          "2026-12-24T08:43:35.015636+00:00",
+          "2026-12-24T08:55:03.642126+00:00",
           100
         ],
         [
@@ -6044,7 +5499,7 @@
           -0.12256267409470756,
           "-20%~-10%",
           0.0,
-          "2026-12-24T08:43:35.015636+00:00",
+          "2026-12-24T08:55:03.642126+00:00",
           100
         ],
         [
@@ -6068,7 +5523,7 @@
           0.04456824512534818,
           "-5%~+5%",
           -222.48,
-          "2026-12-24T08:43:35.015636+00:00",
+          "2026-12-24T08:55:03.642126+00:00",
           100
         ],
         [
@@ -6092,7 +5547,7 @@
           0.07242339832869082,
           "+5%~+10%",
           -352.13,
-          "2026-12-24T08:43:35.015636+00:00",
+          "2026-12-24T08:55:03.642126+00:00",
           100
         ],
         [
@@ -6116,7 +5571,7 @@
           0.08635097493036215,
           "+5%~+10%",
           -414.47,
-          "2026-12-24T08:43:35.015636+00:00",
+          "2026-12-24T08:55:03.642126+00:00",
           100
         ],
         [
@@ -6140,7 +5595,7 @@
           0.10027855153203347,
           "+10%~+20%",
           -475.23,
-          "2026-12-24T08:43:35.015636+00:00",
+          "2026-12-24T08:55:03.642126+00:00",
           100
         ],
         [
@@ -6164,7 +5619,7 @@
           0.11420612813370479,
           "+10%~+20%",
           -534.46,
-          "2026-12-24T08:43:35.015636+00:00",
+          "2026-12-24T08:55:03.642126+00:00",
           100
         ],
         [
@@ -6188,7 +5643,7 @@
           0.1281337047353761,
           "+10%~+20%",
           -592.24,
-          "2026-12-24T08:43:35.015636+00:00",
+          "2026-12-24T08:55:03.642126+00:00",
           100
         ],
         [
@@ -6212,7 +5667,7 @@
           0.14206128133704743,
           "+10%~+20%",
           -648.61,
-          "2026-12-24T08:43:35.015636+00:00",
+          "2026-12-24T08:55:03.642126+00:00",
           100
         ],
         [
@@ -6236,7 +5691,7 @@
           0.058495821727019504,
           "+5%~+10%",
           -2017.11,
-          "2026-12-24T08:41:20.975045+00:00",
+          "2026-12-24T08:53:01.340967+00:00",
           100
         ],
         [
@@ -6260,7 +5715,7 @@
           0.07242339832869082,
           "+5%~+10%",
           -2464.94,
-          "2026-12-24T08:41:20.975045+00:00",
+          "2026-12-24T08:53:01.340967+00:00",
           100
         ],
         [
@@ -6284,7 +5739,7 @@
           0.08635097493036215,
           "+5%~+10%",
           -2901.28,
-          "2026-12-24T08:41:20.975045+00:00",
+          "2026-12-24T08:53:01.340967+00:00",
           100
         ],
         [
@@ -6308,7 +5763,7 @@
           0.10027855153203347,
           "+10%~+20%",
           -3326.58,
-          "2026-12-24T08:41:20.975045+00:00",
+          "2026-12-24T08:53:01.340967+00:00",
           100
         ],
         [
@@ -6332,7 +5787,7 @@
           0.11420612813370479,
           "+10%~+20%",
           -3741.25,
-          "2026-12-24T08:41:20.975045+00:00",
+          "2026-12-24T08:53:01.340967+00:00",
           100
         ],
         [
@@ -6356,7 +5811,7 @@
           0.1281337047353761,
           "+10%~+20%",
           -4145.68,
-          "2026-12-24T08:41:20.975045+00:00",
+          "2026-12-24T08:53:01.340967+00:00",
           100
         ],
         [
@@ -6380,7 +5835,7 @@
           0.14206128133704743,
           "+10%~+20%",
           -4540.24,
-          "2026-12-24T08:41:20.975045+00:00",
+          "2026-12-24T08:53:01.340967+00:00",
           100
         ]
       ]
